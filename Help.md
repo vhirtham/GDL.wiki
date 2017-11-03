@@ -1,1 +1,1 @@
-[Travis Setup](https://github.com/vhirtham/GDL/wiki/Help---Travis)
+[Travis Setup](https://github.com/vhirtham/GDL/wiki/Travis---Setup)
