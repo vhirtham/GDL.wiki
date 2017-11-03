@@ -1,1 +1,3 @@
+* Always make sure that all references used by a function are valid, before passing it to a std::thread. If the thread is part of a class, make sure it is the last member to be initialized.
+
 * If a function with multiple parameters is passed to the constructor of std::thread, all arguments are copied, even if the function explicitly takes a reference or a pointer. To solve this problem, use std::ref to pass a reference.
