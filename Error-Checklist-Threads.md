@@ -1,0 +1,1 @@
+* If a function with multiple parameters is passed to the constructor of std::thread, all arguments are copied, even if the function explicitly takes a reference or a pointer. To solve this problem, use std::ref to pass a reference.
