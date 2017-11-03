@@ -1,0 +1,1 @@
+1. [Checklist of typical Errors](https://github.com/vhirtham/GDL/wiki/Error-Checklist)
