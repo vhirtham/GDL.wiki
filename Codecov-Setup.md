@@ -10,3 +10,6 @@
 ~~~
 
 - Get the link to the codecov batch on the codecov homepage from the projects settings menu.
+
+
+https://github.com/codecov/support/wiki/Codecov-Yaml
