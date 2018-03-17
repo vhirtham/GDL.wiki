@@ -15,7 +15,7 @@ If you are using travis to create the coverage reports for the codecov homepage 
 bash <(curl -s https://codecov.io/bash)
 ~~~
 
-If you use a docker image to build on travis, you might need to create a shared volume to pass the report out of the docker run. There are also other alternatives shown on the codecov homepage. The info how to start docker with a shared volume, have a look here.
+If you use a docker image to build on travis, you might need to create a shared volume to pass the report out of the docker run. There are also other alternatives shown on the codecov homepage. The info how to start docker with a shared volume, have a look [here](https://github.com/vhirtham/GDL/wiki/Docker).
 
 - Get the link to the codecov batch on the codecov homepage from the projects settings menu.
 
