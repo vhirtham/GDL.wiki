@@ -2,7 +2,9 @@
 [C++17](http://www.bfilipek.com/2017/01/cpp17features.html)
 
 ### OpenGL
+
 **UBOs**
+
 https://www.gamedev.net/forums/topic/674379-solved-uniform-buffer-actually-viable/
 
 
