@@ -1,14 +1,13 @@
 ### C++ Standards
-[C++17](http://www.bfilipek.com/2017/01/cpp17features.html)
+- [C++17](http://www.bfilipek.com/2017/01/cpp17features.html)
 
 ### OpenGL
 
 **UBOs**
 
-Performance
-- https://www.gamedev.net/forums/topic/655969-speed-gluniform-vs-uniform-buffer-objects/ Post #17
+- [Using UBOs as fast as possible (post #17)](https://www.gamedev.net/forums/topic/655969-speed-gluniform-vs-uniform-buffer-objects/) 
 - https://www.gamedev.net/forums/topic/674379-solved-uniform-buffer-actually-viable/
 
 
 ### Endianess
-https://commandcenter.blogspot.de/2012/04/byte-order-fallacy.html
+- https://commandcenter.blogspot.de/2012/04/byte-order-fallacy.html
