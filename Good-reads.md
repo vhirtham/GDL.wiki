@@ -25,4 +25,4 @@
 # **Math and Physics**
 
 **Collition**
-[Rectangle - Rectangle](https://stackoverflow.com/questions/31022269/collision-detection-between-two-rectangles-in-java)
+- [Rectangle - Rectangle](https://stackoverflow.com/questions/31022269/collision-detection-between-two-rectangles-in-java)
