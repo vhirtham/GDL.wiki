@@ -17,6 +17,7 @@
 - [Learn OpenGL](https://learnopengl.com/)
 
 **Buffers**
+- [Vertex Buffers - optimal usage](https://developer.apple.com/library/content/documentation/3DDrawing/Conceptual/OpenGLES_ProgrammingGuide/TechniquesforWorkingwithVertexData/TechniquesforWorkingwithVertexData.html)
 - [Buffer streaming methods](https://www.khronos.org/opengl/wiki/Buffer_Object_Streaming)
 - [Using UBOs as fast as possible (post #17)](https://www.gamedev.net/forums/topic/655969-speed-gluniform-vs-uniform-buffer-objects/) 
 - https://www.gamedev.net/forums/topic/674379-solved-uniform-buffer-actually-viable/
