@@ -22,6 +22,10 @@
 - [Using UBOs as fast as possible (post #17)](https://www.gamedev.net/forums/topic/655969-speed-gluniform-vs-uniform-buffer-objects/) 
 - https://www.gamedev.net/forums/topic/674379-solved-uniform-buffer-actually-viable/
 
+**Shaders**
+- [Why you should avoid geometry shaders](https://gamedev.stackexchange.com/questions/48432/why-does-this-geometry-shader-slow-down-my-program-so-much)
+
+
 ***
 # **Math and Physics**
 
