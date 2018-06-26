@@ -21,6 +21,7 @@
 - [Buffer streaming methods](https://www.khronos.org/opengl/wiki/Buffer_Object_Streaming)
 - [Using UBOs as fast as possible (post #17)](https://www.gamedev.net/forums/topic/655969-speed-gluniform-vs-uniform-buffer-objects/) 
 - https://www.gamedev.net/forums/topic/674379-solved-uniform-buffer-actually-viable/
+- [buffer streaming techniques (also check the links at the end)](https://www.bfilipek.com/2015/01/persistent-mapped-buffers-in-opengl.html)
 
 **Shaders**
 - [Why you should avoid geometry shaders](https://gamedev.stackexchange.com/questions/48432/why-does-this-geometry-shader-slow-down-my-program-so-much)
