@@ -1,0 +1,1 @@
+https://github.com/GPUOpen-Tools/CodeXL/releases/tag/v2.5
