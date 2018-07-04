@@ -1,7 +1,4 @@
 1. [Installation and Setup](https://github.com/vhirtham/GDL/wiki/Installation-and-Setup)
-2. [Travis Setup](https://github.com/vhirtham/GDL/wiki/Travis-Setup)
-3. [Codecov Setup](https://github.com/vhirtham/GDL/wiki/Codecov-Setup)
-4. [Docker](https://github.com/vhirtham/GDL/wiki/Docker)
 5. [Debugging](https://github.com/vhirtham/GDL/wiki/Error-Checklist)
 6. [Coding Conventions](https://github.com/vhirtham/GDL/wiki/Coding-conventions)
 7. [Good Reads](https://github.com/vhirtham/GDL/wiki/Good-reads)
