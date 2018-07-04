@@ -1,1 +1,1 @@
-walk through
+1. [Typical mistakes](https://github.com/vhirtham/GDL/wiki/Error-Checklist)
