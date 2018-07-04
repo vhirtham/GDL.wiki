@@ -1,1 +1,1 @@
-1. [Threads / Multithreading](https://github.com/vhirtham/GDL/wiki/Error-Checklist-Threads)
+1. [Threads / Multithreading](https://github.com/vhirtham/GDL/wiki/Typical-Mistakes-Threads)
