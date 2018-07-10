@@ -22,9 +22,9 @@
 
 ### Template parameters 
 - Start with an underscore
-- The name starts with a capital letter (since it is a placeholder for a type/class)
+- The name starts with a small letter
 - Follow the general naming conventions
-- example: `_TemplateParameter`
+- example: `_templateParameter`
 
 
 # List of Abbreviations
