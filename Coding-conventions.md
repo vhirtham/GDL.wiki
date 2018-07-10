@@ -17,7 +17,7 @@
 
 ### Variabes
 - always start with a small letter
-- class member variables get the prefix m (`mMyMemberVariable`)
+- class member variables get the prefix "m" (`mMyMemberVariable`)
 
 
 ### Template parameters 
