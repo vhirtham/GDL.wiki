@@ -1,4 +1,4 @@
 Welcome to the GDL wiki!
-[Tutorials](https://github.com/vhirtham/GDL/wiki/Tutorials)
-[Developers Wiki](https://github.com/vhirtham/GDL/wiki/Developers-Wiki)
+1. [Tutorials](https://github.com/vhirtham/GDL/wiki/Tutorials)
+1. [Developers Wiki](https://github.com/vhirtham/GDL/wiki/Developers-Wiki)
 
