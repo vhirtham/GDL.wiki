@@ -15,7 +15,7 @@
 - Return type should be (generally) derivable from the functions name. For example `IsValid` or `HasNewData` implies a bool as return value and `GetNumTriangeles` an integer type
 
 
-### Variabes
+### Variabes / Instances
 - always start with a small letter
 - class member variables get the prefix "m" (`mMyMemberVariable`)
 
