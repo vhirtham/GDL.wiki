@@ -1,5 +1,6 @@
 It is easier to understand code that has a good readability. The following guidelines should help to produce easily readable code. Even if it can't make complex algorithms simpler it ensures that you can at least follow the used set of instructions.
 
+<br><br>
 
 # Table of Contents  
 1. [**General**](#general)  
@@ -10,12 +11,15 @@ It is easier to understand code that has a good readability. The following guide
    1. [Use range based for loops](#use-range-based-for-loops)  
    1. [Use structured bindings](#use-structured-bindings)
 
+<br><br>
 
 # General
 
 ### Keep functions as short as possible
 
 If there are just a few lines, it is more likely to understand the function. Move subtasks of an algorithm to separate functions and give them a meaningful name. The compiler will most likely inline it anyways so that it won't result in a performance hit. This way a function which might contain hundreds of lines (when everything is written in place) might look like this:
+
+<br>
 
 ### Use blank lines as separator
 
@@ -31,9 +35,13 @@ void InsertIntoDataFile(char* fileName)
 }
 ~~~
 
+<br>
+
 ### Typedefs for templates
 
 When declaring an instance of a template class the line of code can get messy quiet fast. In this it is be better to use a `typedef` or the `using` keyword to define a short descriptive name. 
+
+<br><br>
 
 # Specific topics
 
@@ -45,6 +53,8 @@ for (const auto& element : elements)
     // ... do some stuff ...
 }
 ~~~
+
+<br>
 
 ### Use structured bindings
 Structured bindings are a c++17 feature which make it possible to extract multiple values from a class or array and assign them to different variables within a single line. Additionally it is not even necessary to declare those variables. Beside the obvious usecase of multiple return values it can be used in a nice fashion to simplify a range based for loop over a map (code snipped at the end of the section). Other use cases can be found  [here](https://stackoverflow.com/questions/45480824/what-are-use-cases-for-structured-bindings). Be careful though with using it for multiple return values. The detour over a std::tuple might cost some performance ([read here](https://stackoverflow.com/questions/45698326/does-copy-elision-work-with-structured-bindings)).
