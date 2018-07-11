@@ -4,7 +4,8 @@ It is easier to understand code that has a good readability. The following guide
 # Table of Contents  
 1. [**General**](#general)  
    1. [Keep functions as short as possible](#keep-functions-as-short-as-possible)  
-   1. [Use blank lines as separator](#use-blank-lines-as-separator)   
+   1. [Use blank lines as separator](#use-blank-lines-as-separator)
+   1. [Typedefs for templates](#typedefs-for-templates)
 1. [**Specific topics**](#specific-topics)  
    1. [Use range based for loops](#use-range-based-for-loops)  
    1. [Use structured bindings](#use-structured-bindings)
@@ -30,6 +31,9 @@ void InsertIntoDataFile(char* fileName)
 }
 ~~~
 
+### Typedefs for templates
+
+When declaring an instance of a template class the line of code can get messy quiet fast. In this it is be better to use a `typedef` or the `using` keyword to define a short descriptive name. 
 
 # Specific topics
 
