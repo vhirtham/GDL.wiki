@@ -7,6 +7,7 @@ It is easier to understand code that has a good readability. The following guide
    1. [Keep functions as short as possible](#keep-functions-as-short-as-possible)  
    1. [Use blank lines as separator](#use-blank-lines-as-separator)
    1. [Typedefs for templates](#typedefs-for-templates)
+   1. [Limit class functionality to a minimum](limit-class-functionality-to-a-minimum)
 1. [**Specific topics**](#specific-topics)  
    1. [Use range based for loops](#use-range-based-for-loops)  
    1. [Use structured bindings](#use-structured-bindings)
@@ -39,7 +40,18 @@ void InsertIntoDataFile(char* fileName)
 
 ### Typedefs for templates
 
-When declaring an instance of a template class the line of code can get messy quiet fast. In this it is be better to use a `typedef` or the `using` keyword to define a short descriptive name. 
+When declaring an instance of a template class the line of code can get messy quiet fast. In this case it is better to use a `typedef` or the `using` keyword to define a short descriptive name. 
+
+<br>
+
+### Limit class functionality to a minimum
+
+It is much easier to understand a class that only consists of a few functions and members. It is tempting to code a class which offers a lot of useful features, but most of the time those are not necessary to fulfill the basic purpose. So stick to a limited set of function that are needed by the class to do its core job. Move additional functionality to a separate class or function collection which has the purpose to offer this extra features.
+
+An example: A class for a shader program should basically enable the user to compile a program, set its internal variable (uniforms etc.) and free all resources if the program is no longer needed. So you need some kind of initialization function, some getters and setters for its variables and a deinitialization function. 
+When setting a uniform variable one usually needs to know the program internal handle of that uniform. Since the handle is set during the shader programs compilation there is usually just one way to get this handle: Asking the program for it. So the program class should provide such a feature.
+To query a handle one needs the name of the variable which is used in the shader program. Now there are two ways to get these names: You have the shader code and can look it up, or you can query all variables and create a list of all available uniform names. If one does not know the shader code a function to get all variables at the program class would be helpful, but this additional functionality is more optional than necessary. It is a good candidate to be moved to an extra class or function collection.
+
 
 <br><br>
 
