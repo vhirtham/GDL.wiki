@@ -7,7 +7,7 @@ It is easier to understand code that has a good readability. The following guide
    1. [Keep functions as short as possible](#keep-functions-as-short-as-possible)  
    1. [Use blank lines as separator](#use-blank-lines-as-separator)
    1. [Typedefs for templates](#typedefs-for-templates)
-   1. [Limit class functionality to a minimum](limit-class-functionality-to-a-minimum)
+   1. [Limit class functionality to a minimum](#limit-class-functionality-to-a-minimum)
 1. [**Specific topics**](#specific-topics)  
    1. [Use range based for loops](#use-range-based-for-loops)  
    1. [Use structured bindings](#use-structured-bindings)
