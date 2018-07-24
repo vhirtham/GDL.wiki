@@ -31,6 +31,7 @@
 # **Math and Physics**
 
 **SSE**
+
 [Quaternion multiplication](http://momchil-velikov.blogspot.com/2013/10/fast-sse-quternion-multiplication.html)
 
 **Collision**
