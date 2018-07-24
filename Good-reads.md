@@ -32,8 +32,8 @@
 
 **SSE**
 
-[Quaternion multiplication](http://momchil-velikov.blogspot.com/2013/10/fast-sse-quternion-multiplication.html)
-[example implementations](https://www.agner.org/optimize/#vectorclass) 
+- [Quaternion multiplication](http://momchil-velikov.blogspot.com/2013/10/fast-sse-quternion-multiplication.html)
+- [example implementations](https://www.agner.org/optimize/#vectorclass) 
 
 **Collision**
 - [Rectangle - Rectangle](https://stackoverflow.com/questions/31022269/collision-detection-between-two-rectangles-in-java)
