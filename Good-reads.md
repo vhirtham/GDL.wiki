@@ -38,6 +38,7 @@
 **Rotation**
 
 - [Fast rotations with quaternions](https://blog.molecular-matters.com/2013/05/24/a-faster-quaternion-vector-multiplication/)
+- [Quaternions](https://en.wikipedia.org/wiki/Quaternions_and_spatial_rotation)
 
 **Collision**
 - [Rectangle - Rectangle](https://stackoverflow.com/questions/31022269/collision-detection-between-two-rectangles-in-java)
