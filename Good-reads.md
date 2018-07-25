@@ -42,3 +42,7 @@
 
 **Collision**
 - [Rectangle - Rectangle](https://stackoverflow.com/questions/31022269/collision-detection-between-two-rectangles-in-java)
+
+# Network
+- [List of papers](https://gafferongames.com/tags/networking/)
+- [Nice answer to general problems](https://gamedev.stackexchange.com/questions/249/how-to-write-a-network-game)
