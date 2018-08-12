@@ -8,6 +8,10 @@
 
 - https://commandcenter.blogspot.de/2012/04/byte-order-fallacy.html
 
+**Misc**
+
+- https://stackoverflow.com/questions/237804/what-new-capabilities-do-user-defined-literals-add-to-c
+
 
 
 ***
