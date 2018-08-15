@@ -1,14 +1,19 @@
 # **C++**
 
-**Standards**
+#### Standards
 
 - [C++17](http://www.bfilipek.com/2017/01/cpp17features.html)
 
-**Endianess**
+#### Endianess
 
 - https://commandcenter.blogspot.de/2012/04/byte-order-fallacy.html
 
-**Misc**
+#### Memory Allocation
+
+- [Example: VMem lib](http://www.puredevsoftware.com/vmem/index.htm)
+- [Example: VMem documentation](http://www.puredevsoftware.com/vmem/VMem.pdf)
+
+#### Misc
 
 - https://stackoverflow.com/questions/237804/what-new-capabilities-do-user-defined-literals-add-to-c
 
