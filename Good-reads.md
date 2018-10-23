@@ -15,6 +15,7 @@
 
 
 #### SSE
+- [Short introduction](https://www.cs.virginia.edu/~cr4bd/3330/F2018/simdref.html)
 - [Compiler Definitions](https://stackoverflow.com/questions/28939652/how-to-detect-sse-sse2-avx-avx2-avx-512-avx-128-fma-kcvi-availability-at-compile)
 
 #### Misc
