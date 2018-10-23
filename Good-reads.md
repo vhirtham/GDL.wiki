@@ -13,6 +13,10 @@
 - [Example: VMem lib](http://www.puredevsoftware.com/vmem/index.htm)
 - [Example: VMem documentation](http://www.puredevsoftware.com/vmem/VMem.pdf)
 
+
+#### SSE
+- [Compiler Definitions](https://stackoverflow.com/questions/28939652/how-to-detect-sse-sse2-avx-avx2-avx-512-avx-128-fma-kcvi-availability-at-compile)
+
 #### Misc
 
 - https://stackoverflow.com/questions/237804/what-new-capabilities-do-user-defined-literals-add-to-c
