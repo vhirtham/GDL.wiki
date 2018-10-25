@@ -2,7 +2,9 @@
 
 #### Standards
 
-- [C++17](http://www.bfilipek.com/2017/01/cpp17features.html)
+
+- [C++17 - 1](https://stackoverflow.com/questions/38060436/what-are-the-new-features-in-c17)
+- [C++17 - 2](http://www.bfilipek.com/2017/01/cpp17features.html)
 
 #### Endianess
 
