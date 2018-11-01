@@ -22,6 +22,7 @@
 - [Compiler Definitions](https://stackoverflow.com/questions/28939652/how-to-detect-sse-sse2-avx-avx2-avx-512-avx-128-fma-kcvi-availability-at-compile)
 - [Overview PDF](https://www.inf.ethz.ch/personal/markusp/teaching/263-2300-ETH-spring11/slides/class17.pdf)
 - [Shuffle integers](https://stackoverflow.com/questions/35936635/shuffle-16-bit-vectors-sse)
+- [Shuffle avx](https://stackoverflow.com/questions/40805099/shuffle-avx-256-vector-elements-by-1-position-left-right-c-intrinsics)
 
 #### Misc
 
