@@ -66,6 +66,10 @@
 **Collision**
 - [Rectangle - Rectangle](https://stackoverflow.com/questions/31022269/collision-detection-between-two-rectangles-in-java)
 
+***FEM***
+
+- [Large deformations](https://en.wikipedia.org/wiki/Finite_strain_theory)
+
 *** 
 
 # Network
