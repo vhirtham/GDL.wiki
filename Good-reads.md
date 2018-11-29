@@ -1,10 +1,29 @@
+# Table of Content
+- [**C++**](#c)
+    - [Endianess](#Endianess)
+    - [Memory Allocation](#Memory-Allocation)
+    - [SSE](#SSE)
+    - [Standards](#Standards)
+    - [Misc](#Misc)
+- [**OpenGL**](#OpenGL)
+    - [Buffers](#Buffers)
+    - [Performance](#Performance)
+    - [Shaders](#Shaders)
+    - [Tutorials](#Tutorials)
+- [**Math and Physics**](#Math-and-Physics)
+    - [Projection](#Projection)
+    - [Rotation](#Rotation)
+    - [Collision](#Collision)
+    - [FEM](#FEM)
+- [**Network**](#Network)
+- [**Misc**](#misc-1)
+
+
+***
+
 # **C++**
 
-#### Standards
 
-
-- [C++17 - 1](https://stackoverflow.com/questions/38060436/what-are-the-new-features-in-c17)
-- [C++17 - 2](http://www.bfilipek.com/2017/01/cpp17features.html)
 
 #### Endianess
 
@@ -23,6 +42,14 @@
 - [Overview PDF](https://www.inf.ethz.ch/personal/markusp/teaching/263-2300-ETH-spring11/slides/class17.pdf)
 - [Shuffle integers](https://stackoverflow.com/questions/35936635/shuffle-16-bit-vectors-sse)
 - [Shuffle avx](https://stackoverflow.com/questions/40805099/shuffle-avx-256-vector-elements-by-1-position-left-right-c-intrinsics)
+- [Quaternion multiplication](http://momchil-velikov.blogspot.com/2013/10/fast-sse-quternion-multiplication.html)
+- [example implementations](https://www.agner.org/optimize/#vectorclass) 
+
+#### Standards
+
+
+- [C++17 - 1](https://stackoverflow.com/questions/38060436/what-are-the-new-features-in-c17)
+- [C++17 - 2](http://www.bfilipek.com/2017/01/cpp17features.html)
 
 #### Misc
 
@@ -33,12 +60,6 @@
 ***
 # OpenGL
 
-#### Performance
-- [Approaching zero driver overhead](https://www.slideshare.net/CassEveritt/approaching-zero-driver-overhead)
-
-#### Tutorials
-- [Learn OpenGL](https://learnopengl.com/)
-
 #### Buffers
 - [Vertex Buffers - optimal usage](https://developer.apple.com/library/content/documentation/3DDrawing/Conceptual/OpenGLES_ProgrammingGuide/TechniquesforWorkingwithVertexData/TechniquesforWorkingwithVertexData.html)
 - [Buffer streaming methods](https://www.khronos.org/opengl/wiki/Buffer_Object_Streaming)
@@ -46,23 +67,26 @@
 - https://www.gamedev.net/forums/topic/674379-solved-uniform-buffer-actually-viable/
 - [buffer streaming techniques (also check the links at the end)](https://www.bfilipek.com/2015/01/persistent-mapped-buffers-in-opengl.html)
 
+#### Performance
+- [Approaching zero driver overhead](https://www.slideshare.net/CassEveritt/approaching-zero-driver-overhead)
+
+
 #### Shaders
 - [Why you should avoid geometry shaders](https://gamedev.stackexchange.com/questions/48432/why-does-this-geometry-shader-slow-down-my-program-so-much)
+
+#### Tutorials
+- [Learn OpenGL](https://learnopengl.com/)
+
+
 
 
 ***
 # Math and Physics
 
-#### SSE
-
-- [Quaternion multiplication](http://momchil-velikov.blogspot.com/2013/10/fast-sse-quternion-multiplication.html)
-- [example implementations](https://www.agner.org/optimize/#vectorclass) 
-
 #### Projection
 - [Orthogonal projection](https://www.scratchapixel.com/lessons/3d-basic-rendering/perspective-and-orthographic-projection-matrix/orthographic-projection-matrix)
 
 #### Rotation
-
 - [Fast rotations with quaternions](https://blog.molecular-matters.com/2013/05/24/a-faster-quaternion-vector-multiplication/)
 - [Quaternions](https://en.wikipedia.org/wiki/Quaternions_and_spatial_rotation)
 
