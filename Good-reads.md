@@ -31,45 +31,45 @@
 
 
 ***
-# **OpenGL**
+# OpenGL
 
-**Performance** 
+#### Performance
 - [Approaching zero driver overhead](https://www.slideshare.net/CassEveritt/approaching-zero-driver-overhead)
 
-**Tutorials**
+#### Tutorials
 - [Learn OpenGL](https://learnopengl.com/)
 
-**Buffers**
+#### Buffers
 - [Vertex Buffers - optimal usage](https://developer.apple.com/library/content/documentation/3DDrawing/Conceptual/OpenGLES_ProgrammingGuide/TechniquesforWorkingwithVertexData/TechniquesforWorkingwithVertexData.html)
 - [Buffer streaming methods](https://www.khronos.org/opengl/wiki/Buffer_Object_Streaming)
 - [Using UBOs as fast as possible (post #17)](https://www.gamedev.net/forums/topic/655969-speed-gluniform-vs-uniform-buffer-objects/) 
 - https://www.gamedev.net/forums/topic/674379-solved-uniform-buffer-actually-viable/
 - [buffer streaming techniques (also check the links at the end)](https://www.bfilipek.com/2015/01/persistent-mapped-buffers-in-opengl.html)
 
-**Shaders**
+#### Shaders
 - [Why you should avoid geometry shaders](https://gamedev.stackexchange.com/questions/48432/why-does-this-geometry-shader-slow-down-my-program-so-much)
 
 
 ***
-# **Math and Physics**
+# Math and Physics
 
-**SSE**
+#### SSE
 
 - [Quaternion multiplication](http://momchil-velikov.blogspot.com/2013/10/fast-sse-quternion-multiplication.html)
 - [example implementations](https://www.agner.org/optimize/#vectorclass) 
 
-**Projection**
+#### Projection
 - [Orthogonal projection](https://www.scratchapixel.com/lessons/3d-basic-rendering/perspective-and-orthographic-projection-matrix/orthographic-projection-matrix)
 
-**Rotation**
+#### Rotation
 
 - [Fast rotations with quaternions](https://blog.molecular-matters.com/2013/05/24/a-faster-quaternion-vector-multiplication/)
 - [Quaternions](https://en.wikipedia.org/wiki/Quaternions_and_spatial_rotation)
 
-**Collision**
+#### Collision
 - [Rectangle - Rectangle](https://stackoverflow.com/questions/31022269/collision-detection-between-two-rectangles-in-java)
 
-***FEM***
+#### FEM
 
 - [Large deformations](https://en.wikipedia.org/wiki/Finite_strain_theory)
 
