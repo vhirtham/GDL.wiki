@@ -58,6 +58,9 @@
 - [Quaternion multiplication](http://momchil-velikov.blogspot.com/2013/10/fast-sse-quternion-multiplication.html)
 - [example implementations](https://www.agner.org/optimize/#vectorclass) 
 
+**Projection**
+- [Orthogonal projection](https://www.scratchapixel.com/lessons/3d-basic-rendering/perspective-and-orthographic-projection-matrix/orthographic-projection-matrix)
+
 **Rotation**
 
 - [Fast rotations with quaternions](https://blog.molecular-matters.com/2013/05/24/a-faster-quaternion-vector-multiplication/)
