@@ -26,5 +26,5 @@
 - Follow the general naming conventions
 - example: `_templateParameter`
 
-### typedefs / using
+### Typedefs / using
 - If you use using or typedef the naming of the alias type follows the Class naming conventions
