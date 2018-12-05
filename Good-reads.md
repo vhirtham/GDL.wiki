@@ -85,7 +85,7 @@
 ### Vulkan
 
 #### Tutorials
-- [LearnVulkan](https://learnvulkan.com/book/)
+- [Learn Vulkan](https://learnvulkan.com/book/)
 
 
 ***
