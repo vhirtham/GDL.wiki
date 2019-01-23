@@ -46,6 +46,7 @@
 - [Shuffle avx](https://stackoverflow.com/questions/40805099/shuffle-avx-256-vector-elements-by-1-position-left-right-c-intrinsics)
 - [Quaternion multiplication](http://momchil-velikov.blogspot.com/2013/10/fast-sse-quternion-multiplication.html)
 - [example implementations](https://www.agner.org/optimize/#vectorclass) 
+- [4x4 Inverse](https://lxjk.github.io/2017/09/03/Fast-4x4-Matrix-Inverse-with-SSE-SIMD-Explained.html)
 
 #### Standards
 
