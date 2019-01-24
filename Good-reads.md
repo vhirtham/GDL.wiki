@@ -7,6 +7,7 @@
     - [Misc](#Misc)
 - [**OpenGL**](#OpenGL)
     - [Buffers](#Buffers)
+    - [Culling](#Culling)
     - [Performance](#Performance)
     - [Shaders](#Shaders)
     - [Tutorials](#Tutorials)
@@ -69,9 +70,13 @@
 - https://www.gamedev.net/forums/topic/674379-solved-uniform-buffer-actually-viable/
 - [buffer streaming techniques (also check the links at the end)](https://www.bfilipek.com/2015/01/persistent-mapped-buffers-in-opengl.html)
 
+#### Culling
+-[Occlusion Culling Overview](https://www.gamesindustry.biz/articles/2016-12-07-overview-on-popular-occlusion-culling-techniques)
+
+
+
 #### Performance
 - [Approaching zero driver overhead](https://www.slideshare.net/CassEveritt/approaching-zero-driver-overhead)
-
 
 #### Shaders
 - [Why you should avoid geometry shaders](https://gamedev.stackexchange.com/questions/48432/why-does-this-geometry-shader-slow-down-my-program-so-much)
