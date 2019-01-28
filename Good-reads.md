@@ -5,6 +5,7 @@
     - [SSE](#SSE)
     - [Standards](#Standards)
     - [Misc](#Misc)
+- [**Rendering Techniques](#Rendering-Techniques)
 - [**OpenGL**](#OpenGL)
     - [Buffers](#Buffers)
     - [Culling](#Culling)
@@ -59,6 +60,12 @@
 #### Misc
 
 - https://stackoverflow.com/questions/237804/what-new-capabilities-do-user-defined-literals-add-to-c
+
+
+***
+# Rendering Techniques
+
+- [GPU Gems](https://developer.nvidia.com/gpugems/GPUGems/gpugems_ch01.html)
 
 
 ***
