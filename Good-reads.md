@@ -5,7 +5,7 @@
     - [SSE](#SSE)
     - [Standards](#Standards)
     - [Misc](#Misc)
-- [**Rendering Techniques](#Rendering-Techniques)
+- [**Rendering Techniques**](#Rendering-Techniques)
 - [**OpenGL**](#OpenGL)
     - [Buffers](#Buffers)
     - [Culling](#Culling)
