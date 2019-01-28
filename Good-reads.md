@@ -46,7 +46,8 @@
 - [Shuffle integers](https://stackoverflow.com/questions/35936635/shuffle-16-bit-vectors-sse)
 - [Shuffle avx](https://stackoverflow.com/questions/40805099/shuffle-avx-256-vector-elements-by-1-position-left-right-c-intrinsics)
 - [Quaternion multiplication](http://momchil-velikov.blogspot.com/2013/10/fast-sse-quternion-multiplication.html)
-- [example implementations](https://www.agner.org/optimize/#vectorclass) 
+- [Example implementations](https://www.agner.org/optimize/#vectorclass)
+- [Example Implementations Intel](https://software.intel.com/en-us/articles/optimized-matrix-library-for-use-with-the-intel-pentiumr-4-processors-sse2-instructions/) 
 - [4x4 Inverse](https://lxjk.github.io/2017/09/03/Fast-4x4-Matrix-Inverse-with-SSE-SIMD-Explained.html)
 
 #### Standards
