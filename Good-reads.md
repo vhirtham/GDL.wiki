@@ -104,7 +104,9 @@
 
 ***
 # Math and Physics
-
+#### Linear Algebra
+- [Determinants of block matrices with commuting blocks](https://math.stackexchange.com/questions/1296257/determinant-of-block-matrix-with-commuting-blocks)
+- [Determinant of block matrices (Paper)](http://www.ee.iisc.ac.in/new/people/faculty/prasantg/downloads/blocks.pdf)
 #### Projection
 - [Orthogonal projection](https://www.scratchapixel.com/lessons/3d-basic-rendering/perspective-and-orthographic-projection-matrix/orthographic-projection-matrix)
 
