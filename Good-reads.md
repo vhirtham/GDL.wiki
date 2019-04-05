@@ -5,6 +5,7 @@
     - [SSE](#SSE)
     - [Standards](#Standards)
     - [Misc](#Misc)
+- [**CMake**](#CMake)
 - [**Rendering Techniques**](#Rendering-Techniques)
 - [**OpenGL**](#OpenGL)
     - [Buffers](#Buffers)
@@ -62,6 +63,10 @@
 
 - https://stackoverflow.com/questions/237804/what-new-capabilities-do-user-defined-literals-add-to-c
 
+***
+# CMake
+
+- [Modern CMake 1](https://pabloariasal.github.io/2018/02/19/its-time-to-do-cmake-right/)
 
 ***
 # Rendering Techniques
