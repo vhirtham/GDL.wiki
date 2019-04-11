@@ -113,6 +113,9 @@
 #### Linear Algebra
 - [Determinants of block matrices with commuting blocks](https://math.stackexchange.com/questions/1296257/determinant-of-block-matrix-with-commuting-blocks)
 - [Determinant of block matrices (Paper)](http://www.ee.iisc.ac.in/new/people/faculty/prasantg/downloads/blocks.pdf)
+- [Gauss vs. LU](https://autarkaw.org/2008/06/04/lu-decomposition-takes-more-computational-time-than-gaussian-elimination-what-gives/)
+
+
 #### Projection
 - [Orthogonal projection](https://www.scratchapixel.com/lessons/3d-basic-rendering/perspective-and-orthographic-projection-matrix/orthographic-projection-matrix)
 
