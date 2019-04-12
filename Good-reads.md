@@ -116,7 +116,7 @@
 - [LU and Cholesky decomposition](http://www.math.iit.edu/~fass/477577_Chapter_7.pdf)
 - [Gauss vs. LU](https://autarkaw.org/2008/06/04/lu-decomposition-takes-more-computational-time-than-gaussian-elimination-what-gives/)
 - [Fast linear algebra library (high performance computing)](http://apfel.mathematik.uni-ulm.de/~lehn/ulmBLAS/)
-
+- [Blocked LU (just a reminder that there are optimizations for larger systems - not sure if needed, since we are dealing with small systems)](http://www.netlib.org/lapack/lawnspdf/lawn40.pdf)
 
 #### Projection
 - [Orthogonal projection](https://www.scratchapixel.com/lessons/3d-basic-rendering/perspective-and-orthographic-projection-matrix/orthographic-projection-matrix)
