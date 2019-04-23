@@ -144,3 +144,4 @@
 
 - [Skinning Tutorials](https://www.youtube.com/playlist?list=PLRIWtICgwaX2tKWCxdeB7Wv_rTET9JtWW)
 - [Why is it hard to make an MMO (3. or 4. answer for links to other one Person MMOs)](https://gamedev.stackexchange.com/questions/90/why-is-it-so-expensive-to-develop-an-mmo?noredirect=1&lq=1)
+- [Law and Licensing](https://www.reddit.com/r/gamedev/comments/5pxldd/ultimate_as_promised_guide_to_legal_needs_and/)
