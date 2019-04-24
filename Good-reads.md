@@ -39,6 +39,7 @@
 
 - [Example: VMem lib](http://www.puredevsoftware.com/vmem/index.htm)
 - [Example: VMem documentation](http://www.puredevsoftware.com/vmem/VMem.pdf)
+- [Interesting thread - Discussion about allocators starting at page 2](https://www.gamedev.net/forums/topic/702109-game-engine-api-smart-pointers-or-not/?page=3)
 
 
 #### SSE
