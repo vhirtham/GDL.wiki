@@ -133,6 +133,7 @@
 #### FEM
 
 - [Large deformations](https://en.wikipedia.org/wiki/Finite_strain_theory)
+- [Newmark and other time integration schemes](https://www.sciencedirect.com/topics/engineering/newmark-method)
 
 *** 
 
