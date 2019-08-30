@@ -45,6 +45,7 @@
 #### SSE
 - [Intel Guide](https://software.intel.com/sites/landingpage/IntrinsicsGuide/#expand=3591,3831)
 - [Short introduction](https://www.cs.virginia.edu/~cr4bd/3330/F2018/simdref.html)
+- [Latency and throughput](https://stackoverflow.com/questions/40878534/latency-vs-throughput-in-intel-intrinsics)
 - [Compiler Definitions](https://stackoverflow.com/questions/28939652/how-to-detect-sse-sse2-avx-avx2-avx-512-avx-128-fma-kcvi-availability-at-compile)
 - [Overview PDF](https://www.inf.ethz.ch/personal/markusp/teaching/263-2300-ETH-spring11/slides/class17.pdf)
 - [Shuffle integers](https://stackoverflow.com/questions/35936635/shuffle-16-bit-vectors-sse)
