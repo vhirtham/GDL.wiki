@@ -5,6 +5,7 @@
     - [SSE](#SSE)
     - [Standards](#Standards)
     - [Misc](#Misc)
+- [**Optimization**](#Optimization)
 - [**CMake**](#CMake)
 - [**Rendering Techniques**](#Rendering-Techniques)
 - [**OpenGL**](#OpenGL)
@@ -64,6 +65,11 @@
 #### Misc
 
 - https://stackoverflow.com/questions/237804/what-new-capabilities-do-user-defined-literals-add-to-c
+
+***
+# Optimization
+
+- [Multiple Optimization topics](https://www.agner.org/optimize/)
 
 ***
 # CMake
