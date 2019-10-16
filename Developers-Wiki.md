@@ -4,5 +4,6 @@
 1. [Math and physics](https://github.com/vhirtham/GDL/wiki/Math-and-physics)
 1. [OpenGL](https://github.com/vhirtham/GDL/wiki/OpenGL)
 1. [Optimization](https://github.com/vhirtham/GDL/wiki/Optimization)
+1. [Assets](https://github.com/vhirtham/GDL/wiki/Assets)
 
 
