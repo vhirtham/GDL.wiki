@@ -12,6 +12,7 @@
     - [Buffers](#Buffers)
     - [Culling](#Culling)
     - [Performance](#Performance)
+    - [Rendering Techniques](#RenderingTechniques)
     - [Shaders](#Shaders)
     - [Tutorials](#Tutorials)
 - [**Vulkan**](#Vulkan)
@@ -99,6 +100,11 @@
 
 #### Performance
 - [Approaching zero driver overhead](https://www.slideshare.net/CassEveritt/approaching-zero-driver-overhead)
+
+#### Rendering Techniques
+- [forward+ shading](https://www.3dgep.com/forward-plus/)
+- [forward+ shading (pdf)](https://takahiroharada.files.wordpress.com/2015/04/forward_plus.pdf)
+- [tiled deferred shading (pdf)](http://www.cse.chalmers.se/~uffe/tiled_shading_preprint.pdf)
 
 #### Shaders
 - [Why you should avoid geometry shaders](https://gamedev.stackexchange.com/questions/48432/why-does-this-geometry-shader-slow-down-my-program-so-much)
