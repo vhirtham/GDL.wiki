@@ -118,6 +118,7 @@
 
 #### Tutorials
 - [Learn Vulkan](https://learnvulkan.com/book/)
+- [Khronos Samples](https://github.com/KhronosGroup/Vulkan-Samples)
 
 
 ***
