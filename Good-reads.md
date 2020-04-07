@@ -84,6 +84,7 @@
 - [forward+ shading](https://www.3dgep.com/forward-plus/)
 - [forward+ shading (pdf)](https://takahiroharada.files.wordpress.com/2015/04/forward_plus.pdf)
 - [tiled deferred shading (pdf)](http://www.cse.chalmers.se/~uffe/tiled_shading_preprint.pdf)
+- [Shadow Volumes](https://developer.nvidia.com/sites/all/modules/custom/gpugems/books/GPUGems/gpugems_ch09.html)
 
 ***
 # OpenGL
