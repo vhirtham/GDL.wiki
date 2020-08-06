@@ -35,3 +35,7 @@ If you need to share data with the host machine you can run with the `-v` flag:
 docker run -it -v ${FOLDER_ON_HOST}:${FOLDER_ON_IMAGE} vhirtham/gdl
 ~~~
 Now you should be capable of transferring data
+
+# Docker with GUI
+
+- [link 1](https://forums.docker.com/t/still-not-sure-how-to-run-gui-apps-in-docker-containers/79103)
