@@ -81,6 +81,7 @@
 # CMake
 
 - [Modern CMake 1](https://pabloariasal.github.io/2018/02/19/its-time-to-do-cmake-right/)
+- [Modern CMake 2](https://cliutils.gitlab.io/modern-cmake/)
 
 ***
 # Rendering Techniques
